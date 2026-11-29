@@ -1,6 +1,7 @@
 # robots.txt for https://desenrascado.pt/
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Sitemaps & AI Context
 Sitemap: https://desenrascado.pt/sitemap.xml
