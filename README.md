@@ -72,7 +72,7 @@ Navega para `http://localhost:8080`.
 ## 👤 Autor & Apoio
 
 Desenvolvido por **[birth1mark](https://github.com/birth1mark)**.  
-Portfolio & Engenharia: [birth1mark.com](https://birth1mark.com) · [hi@birth1mark.com](mailto:hi@birth1mark.com)
+Portfolio & Engenharia: [birth1mark.com](https://birth1mark.com/)
 
 ☕ **Apoiar o Criador**: Se gostas do *Desenrascado* e queres apoiar o desenvolvimento de novos jogos e ferramentas independentes, podes [pagar um café](https://donate.stripe.com/14AfZh8sC6bagMa0dte3e00). Qualquer apoio faz uma diferença enorme!
 
