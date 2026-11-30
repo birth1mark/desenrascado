@@ -7,7 +7,6 @@
 - Política de Privacidade (Web & Android): https://desenrascado.pt/privacy
 - Sitemap XML: https://desenrascado.pt/sitemap.xml
 - Autor / Portfólio: https://birth1mark.com/ (birth1mark)
-- Contacto: hi@birth1mark.com
 - Repositório GitHub: https://github.com/birth1mark/desenrascado
 
 ## Funcionalidades Principais

@@ -138,6 +138,45 @@
             font-size: 0.75rem;
             margin-top: 24px;
         }
+        .contact-btn {
+            background: none;
+            border: none;
+            padding: 0;
+            font: inherit;
+            font-weight: 700;
+            color: #fde68a;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            cursor: pointer;
+            transition: color 0.15s ease;
+        }
+        .contact-btn:hover { color: #fbbf24; }
+        .contact-btn:focus-visible {
+            outline: 2px solid var(--amber);
+            outline-offset: 3px;
+            border-radius: 2px;
+        }
+        #contact-toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 999;
+            background: #f8fafc;
+            color: #0b0e14;
+            border: 1px solid var(--amber);
+            font-family: ui-monospace, 'Fira Code', monospace;
+            font-size: 0.78rem;
+            padding: 10px 14px;
+            border-radius: 5px;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(8px);
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        #contact-toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
     </style>
 </head>
 <body>
@@ -184,13 +223,14 @@
 
         <section>
             <h2>3. Eliminação de Dados &amp; Contacto / Data Deletion &amp; Contact</h2>
-            <p>Podes apagar todo o progresso local em qualquer momento limpando os dados da aplicação nas definições do Android ou iniciando um Novo Jogo. Caso pretendas solicitar a remoção de uma alcunha submetida no Top 10 público, contacta o programador através de <a href="mailto:hi@birth1mark.com"><strong>hi@birth1mark.com</strong></a> ou <a href="https://birth1mark.com/" target="_blank" rel="noopener"><strong>birth1mark.com</strong></a>.</p>
-            <p>You may erase all local game data at any time via Android App Storage settings. To request removal of an optional nickname from the public Hall of Fame, contact the developer via <a href="mailto:hi@birth1mark.com"><strong>hi@birth1mark.com</strong></a> or <a href="https://birth1mark.com/" target="_blank" rel="noopener"><strong>birth1mark.com</strong></a>.</p>
+            <p>Podes apagar todo o progresso local em qualquer momento limpando os dados da aplicação nas definições do Android ou iniciando um Novo Jogo. Caso pretendas solicitar a remoção de uma alcunha submetida no Top 10 público, contacta o programador através de <button type="button" class="contact-btn" data-contact data-toast-prefix="Email copiado: ">email (copiar)</button> ou <a href="https://birth1mark.com/" target="_blank" rel="noopener"><strong>birth1mark.com</strong></a>.</p>
+            <p>You may erase all local game data at any time via Android App Storage settings. To request removal of an optional nickname from the public Hall of Fame, contact the developer via <button type="button" class="contact-btn" data-contact data-toast-prefix="Email copied: ">email (copy)</button> or <a href="https://birth1mark.com/" target="_blank" rel="noopener"><strong>birth1mark.com</strong></a>.</p>
         </section>
 
         <footer>
             O Desenrascado · Desenvolvido por birth1mark · Lisboa
         </footer>
     </div>
+    <script src="/contact.js" defer></script>
 </body>
 </html>
