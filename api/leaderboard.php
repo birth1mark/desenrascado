@@ -1,6 +1,6 @@
 <?php
 /**
- * DESENRASCADO — Registo Nacional de Despejados (API de Leaderboard)
+ * DESENRASCADO: Registo Nacional de Despejados (API de Leaderboard)
  * Backend blindado com SQLite3 isolado, sem dependências externas.
  */
 

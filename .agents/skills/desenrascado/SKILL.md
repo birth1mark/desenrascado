@@ -6,10 +6,10 @@ description: >-
   Use whenever developing, modifying, styling, balancing, or deploying the Desenrascado retro RPG adventure.
 ---
 
-# O Desenrascado — Manual de Engenharia e Desenvolvimento
+# O Desenrascado: Manual de Engenharia e Desenvolvimento
 
 ## 1. Visão Geral do Projeto
-- **Título**: *O Desenrascado — Sobrevivência Urbana em Lisboa (16-bit)*
+- **Título**: *O Desenrascado: Sobrevivência Urbana em Lisboa (16-bit)*
 - **Conceito**: Simulador retro de sobrevivência urbana, carreira e finanças em Lisboa, com estética de aventura gráfica 16-bit LucasArts SCUMM (ao estilo de *Monkey Island 2*, *Fate of Atlantis* e *Day of the Tentacle*).
 - **Repositório Git**: `birth1mark/desenrascado` (`https://github.com/birth1mark/desenrascado.git`)
 - **URL em Produção**: `https://desenrascado.pt/` (via Cloudflare Worker `desenrascado` reverse proxy)
@@ -38,7 +38,7 @@ O tabuleiro é contínuo e dividido nos seguintes marcos lisboetas de este a oes
    - Candeeiro histórico em ferro fundido verde e lanterna dourada a `x: 126..134`.
    - Arbusto verdejante em canteiro de pedra atrás do candeeiro a `x: 115..145, y: 155..190`.
 
-2. **IEFP — Instituto de Emprego e Formação Profissional** (`x: 148..221`):
+2. **IEFP: Instituto de Emprego e Formação Profissional** (`x: 148..221`):
    - Fachada tradicional com azulejos azuis e portas verdes.
    - **Regra do Pavimento**: À frente do IEFP e do Banco (`x: 148..307, y: 188..218`) é estritamente **empedrado de rua / paralelepípedos** de Lisboa. **NUNCA** colocar calçada decorativa aqui. A rua separa os dois passeios elevados e deixa as entradas amplamente desimpedidas.
    - **NPC**: Mariana (recrutadora sénior do IEFP, 45 anos, loura, experiente e profissional).

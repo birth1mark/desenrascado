@@ -760,7 +760,7 @@ assert.strictEqual(vm.runInContext("activeCutscene.config.slides[0].portraitId",
 console.log("✓ 16. Cenários 16-Bit Banco & Modas Chiado, Casa Dinâmica por Escalão e Avatar da Marta validados!");
 
 // ============================================================================
-// TESTE 17: SISTEMA V8.0 — ALTA SOCIEDADE ZULMIRA, SILÊNCIO EX-PARCEIROS, DESVIO DE CAIXOTES, CÓDEX CASEIRO & COMPANHEIROS EM CASA
+// TESTE 17: SISTEMA V8.0: ALTA SOCIEDADE ZULMIRA, SILÊNCIO EX-PARCEIROS, DESVIO DE CAIXOTES, CÓDEX CASEIRO & COMPANHEIROS EM CASA
 // ============================================================================
 // 1. Requisitos de Elite para D. Zulmira
 vm.runInContext(`

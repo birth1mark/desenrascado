@@ -25,7 +25,7 @@ zulmira_port_bg = Image.open(f'{assets_dir}/portrait_zulmira_bg.png').convert('R
 test_configs = [
     {
         'id': 'banco',
-        'name': 'CAIXA / BANCO — BANCA & CRÉDITO',
+        'name': 'CAIXA / BANCO: BANCA & CRÉDITO',
         'interior': banco_int,
         'port_bg': banco_port_bg,
         'bust': alcoviteiro_bust,
@@ -45,7 +45,7 @@ test_configs = [
     },
     {
         'id': 'loja_roupa',
-        'name': 'MODAS CHIADO — ALFAIATARIA TRADICIONAL',
+        'name': 'MODAS CHIADO: ALFAIATARIA TRADICIONAL',
         'interior': loja_int,
         'port_bg': zulmira_port_bg,
         'bust': zulmira_bust,
@@ -65,7 +65,7 @@ test_configs = [
     },
     {
         'id': 'casa_t0',
-        'name': 'O TEU TETO — BANCO DE JARDIM NO ROSSIO',
+        'name': 'O TEU TETO: BANCO DE JARDIM NO ROSSIO',
         'interior': tier0_bg,
         'port_bg': Image.open(f'{assets_dir}/portrait_casa_tier0_bg.png').convert('RGBA'),
         'bust': ze_bust,
@@ -85,7 +85,7 @@ test_configs = [
     },
     {
         'id': 'casa_t4',
-        'name': 'O TEU TETO — T1 POMBALINO NO CHIADO (PALACETE)',
+        'name': 'O TEU TETO: T1 POMBALINO NO CHIADO (PALACETE)',
         'interior': tier4_bg,
         'port_bg': Image.open(f'{assets_dir}/portrait_casa_tier4_bg.png').convert('RGBA'),
         'bust': ze_bust,

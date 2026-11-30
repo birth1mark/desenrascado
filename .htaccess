@@ -1,5 +1,5 @@
 # ==============================================================================
-# Desenrascado — Origin Protection (desenrascado.pt), Security & Cache Controls
+# Desenrascado: Origin Protection (desenrascado.pt), Security & Cache Controls
 # ==============================================================================
 
 RewriteEngine On
@@ -29,7 +29,7 @@ RewriteRule ^llm\.txt$ https://desenrascado.pt/llms.txt [R=301,L]
 RewriteCond %{HTTP_USER_AGENT} !^Desenrascado-Edge-Proxy [NC]
 RewriteRule ^(.*)$ https://desenrascado.pt/$1 [R=301,L,QSA]
 
-# 4. Nice URLs for Cloudflare Edge Proxy (internal rewrites — zero redirect loops)
+# 4. Nice URLs for Cloudflare Edge Proxy (internal rewrites: zero redirect loops)
 RewriteRule ^wiki/?$ wiki.html [L]
 RewriteRule ^privacy/?$ privacy.html [L]
 

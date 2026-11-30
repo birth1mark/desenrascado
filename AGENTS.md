@@ -1,12 +1,12 @@
-# O Desenrascado — Diretrizes do Agente & Regras do Projeto
+# O Desenrascado: Diretrizes do Agente & Regras do Projeto
 
-Bem-vindo ao projeto **O Desenrascado — Sobrevivência Urbana em Lisboa (16-bit)**.
+Bem-vindo ao projeto **O Desenrascado: Sobrevivência Urbana em Lisboa (16-bit)**.
 Este ficheiro é a fonte da verdade para o desenvolvimento, manutenção e evolução deste projeto. Qualquer agente ou programador que trabalhe neste repositório DEVE seguir rigorosamente estas diretrizes.
 
 ---
 
 ## 1. Identidade e Repositórios
-- **Título**: *O Desenrascado — Sobrevivência Urbana em Lisboa (16-bit)*
+- **Título**: *O Desenrascado: Sobrevivência Urbana em Lisboa (16-bit)*
 - **Repositório Git**: `birth1mark/desenrascado` (`https://github.com/birth1mark/desenrascado.git`)
 - **Produção (Live)**: `https://desenrascado.pt/` (via Cloudflare Worker `desenrascado` reverse proxy)
 - **Servidor Remoto (Origem WebTuga)**: `webtuga:desenrascado.pormenores.net/`
@@ -30,7 +30,7 @@ Este ficheiro é a fonte da verdade para o desenvolvimento, manutenção e evolu
    - Passeio de calçada portuguesa (*mar largo*) sob as escadas (`x: 0..148, y: 196..218`).
    - Termina a `x: 148` com lancil de cantaria e canto arredondado de 90° com moldura de cantaria clara.
    - Candeeiro histórico a `x: 126..134` e canteiro com arbusto verdejante a `x: 115..145, y: 155..190`.
-2. **IEFP — Emprego e Formação** (`x: 148..221`):
+2. **IEFP: Emprego e Formação** (`x: 148..221`):
    - Fachada de azulejos azuis e portas verdes.
    - **Chão Frontal**: Estritamente **empedrado de rua / paralelepípedos** (`x: 148..307, y: 188..218`). **NUNCA** colocar calçada decorativa aqui. O empedrado de rua separa os passeios e mantém a praça cívica aberta.
    - **NPC**: Mariana (recrutadora sénior, 45 anos, loura, experiente e acolhedora).
