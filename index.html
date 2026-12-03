@@ -133,200 +133,164 @@
         @media (max-width: 768px) {
             body {
                 background-attachment: scroll;
-                padding: 8px 6px 24px;
+                padding: 8px 6px 28px;
             }
         }
 
-        /* Gabinete / Bezel Estilo Aventura Gráfica LucasArts (SCUMM Engine) */
+        /* Moldura Unificada "Noite Alfacinha · Boutique Retro" */
         #arcade-cabinet {
             width: 100%;
-            max-width: 970px;
+            max-width: 980px;
             display: flex;
             flex-direction: column;
-            align-items: center;
-            background: linear-gradient(180deg, #22150c 0%, #120b06 100%);
-            border: 4px solid #5c2d12;
-            border-radius: 8px;
-            box-shadow: 
-                0 0 0 2px #d97706,
-                0 0 0 4px #291104,
-                0 30px 60px rgba(0, 0, 0, 0.98),
-                0 0 40px rgba(245, 158, 11, 0.25);
-            padding: 8px;
+            align-items: stretch;
+            background: rgba(8, 12, 24, 0.88);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(245, 158, 11, 0.42);
+            border-radius: 10px;
+            box-shadow:
+                0 24px 64px rgba(0, 0, 0, 0.78),
+                0 0 0 1px rgba(148, 163, 184, 0.08),
+                inset 0 1px 0 rgba(251, 191, 36, 0.14);
+            padding: 10px;
             position: relative;
-            box-sizing: border-box;
         }
 
-        /* Marquee / Cabeçalho de Aventura Gráfica LucasArts */
-        #arcade-marquee {
+        /* Cabeçalho Fino numa Única Linha */
+        #arcade-header {
             width: 100%;
-            background: linear-gradient(180deg, #2a180d 0%, #0d0704 100%);
-            border: 2px solid #d97706;
-            border-radius: 4px;
-            padding: 9px 16px;
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
-            margin-bottom: 6px;
-            box-shadow: inset 0 0 20px rgba(245, 158, 11, 0.22);
-            box-sizing: border-box;
+            gap: 12px;
+            padding: 2px 4px 10px;
         }
 
-        .marquee-center {
-            text-align: center;
-            flex: 1;
-        }
-
-        .marquee-badge {
-            font-family: 'Press Start 2P', monospace;
-            font-size: 0.46rem;
-            color: #38bdf8;
-            letter-spacing: 1.5px;
-            margin-bottom: 3px;
-            text-transform: uppercase;
-        }
-
-        .marquee-title {
-            font-family: 'Press Start 2P', monospace;
-            font-size: 1.25rem;
-            color: #fbbf24;
-            text-shadow: 
-                0 0 16px rgba(245, 158, 11, 0.7),
-                2px 2px 0 #78350f,
-                3px 3px 0 #291104;
-            letter-spacing: 2px;
-            margin: 2px 0;
-        }
-
-        .marquee-subtitle {
-            font-family: 'Fira Code', monospace;
-            font-size: 0.68rem;
-            color: #cbd5e1;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
-
-        .marquee-decor {
-            font-size: 1.1rem;
-            color: #f59e0b;
-            text-shadow: 0 0 8px rgba(245, 158, 11, 0.5);
-            padding: 0 8px;
-        }
-
-        /* Barra de Ações & Atalhos */
-        #arcade-toolbar {
-            width: 100%;
+        .header-brand {
             display: flex;
-            flex-direction: column;
             align-items: center;
-            justify-content: center;
-            gap: 6px;
-            padding: 4px 6px 8px;
-            box-sizing: border-box;
-            text-align: center;
+            gap: 10px;
+            min-width: 0;
+            flex-wrap: wrap;
         }
 
         .arcade-link {
             color: #94a3b8;
             text-decoration: none;
-            background: rgba(15, 23, 42, 0.9);
-            padding: 4px 10px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 3px 8px;
             border-radius: 4px;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            font-size: 0.65rem;
-            font-weight: 700;
-            transition: all 0.2s ease;
+            background: rgba(15, 23, 42, 0.75);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            transition: all 0.18s ease;
             white-space: nowrap;
-            margin-bottom: 2px;
         }
         .arcade-link:hover {
             color: #fbbf24;
-            border-color: #f59e0b;
+            border-color: rgba(245, 158, 11, 0.6);
         }
 
-        .arcade-actions {
-            width: 100%;
+        .header-sep {
+            color: #475569;
+            font-size: 0.75rem;
+            user-select: none;
+        }
+
+        .brand-title {
+            font-family: var(--font-pixel);
+            font-size: 0.92rem;
+            color: #fbbf24;
+            letter-spacing: 1.5px;
+            text-shadow: 0 0 14px rgba(245, 158, 11, 0.35), 2px 2px 0 #090d16;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .brand-tag {
+            font-family: var(--font-mono);
+            font-size: 0.62rem;
+            font-weight: 700;
+            color: #7dd3fc;
+            background: rgba(14, 116, 144, 0.22);
+            border: 1px solid rgba(56, 189, 248, 0.32);
+            padding: 2px 7px;
+            border-radius: 999px;
+            letter-spacing: 0.6px;
+            white-space: nowrap;
+        }
+
+        .sys-controls {
             display: flex;
+            align-items: center;
             gap: 6px;
             flex-wrap: nowrap;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-        }
-
-        .toolbar-divider {
-            width: 1px;
-            height: 18px;
-            background: rgba(255, 255, 255, 0.15);
-            margin: 0 3px;
+            flex-shrink: 0;
         }
 
         .arcade-btn {
-            background: linear-gradient(180deg, #1e2433 0%, #0c101a 100%);
-            border: 1px solid #78350f;
-            color: #fbbf24;
-            padding: 5px 9px;
-            border-radius: 3px;
-            font-family: 'Press Start 2P', monospace;
-            font-size: 0.46rem;
+            background: linear-gradient(180deg, rgba(22, 30, 50, 0.96) 0%, rgba(11, 16, 30, 0.98) 100%);
+            border: 1px solid rgba(148, 163, 184, 0.26);
+            color: #e2e8f0;
+            padding: 6px 11px;
+            border-radius: 5px;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 600;
             cursor: pointer;
             transition: all 0.15s ease;
-            box-shadow: 0 2px 0 #020617, inset 0 1px 0 rgba(251, 191, 36, 0.15);
-            box-sizing: border-box;
+            box-shadow: 0 2px 0 rgba(2, 6, 23, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.06);
             text-align: center;
             white-space: nowrap;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            min-height: 26px;
+            gap: 5px;
+            min-height: 34px;
+            text-decoration: none;
         }
         .arcade-btn:hover {
-            border-color: #fbbf24;
-            color: #ffffff;
-            background: linear-gradient(180deg, #2d374d 0%, #141c2c 100%);
+            border-color: rgba(251, 191, 36, 0.78);
+            color: #fbbf24;
+            background: linear-gradient(180deg, rgba(30, 41, 66, 0.98) 0%, rgba(15, 23, 42, 0.98) 100%);
             transform: translateY(-1px);
-            box-shadow: 0 3px 8px rgba(245, 158, 11, 0.35);
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.22);
         }
         .arcade-btn:active {
             transform: translateY(1px);
-            box-shadow: 0 0 0;
+            box-shadow: none;
         }
-        #btn-curriculum {
-            border-color: #3b82f6;
-            color: #93c5fd;
-            min-width: 86px;
-        }
-        #btn-curriculum:hover {
-            background: #1d4ed8;
-            color: #fff;
-        }
-        #btn-achievements {
-            border-color: #f59e0b;
-            color: #fde68a;
-            min-width: 90px;
-        }
-        #btn-achievements:hover {
-            background: #b45309;
-            color: #fff;
-        }
-        #btn-leaderboard {
-            border-color: #8b5cf6;
-            color: #ddd6fe;
-            min-width: 74px;
-        }
-        #btn-leaderboard:hover {
-            background: #6d28d9;
-            color: #fff;
-        }
+
         .arcade-btn.btn-sys {
-            border-color: #334155;
-            color: #94a3b8;
-            min-width: 76px;
+            font-size: 0.70rem;
+            padding: 5px 9px;
+            min-height: 30px;
+            color: #cbd5e1;
         }
-        .arcade-btn.btn-sys:hover {
-            border-color: #64748b;
-            color: #f8fafc;
-            background: #1e293b;
+        .arcade-btn.btn-sys.is-active {
+            border-color: rgba(245, 158, 11, 0.7);
+            color: #fbbf24;
+        }
+
+        .btn-codex {
+            background: linear-gradient(180deg, #b45309 0%, #78350f 100%);
+            border-color: #f59e0b;
+            color: #fef3c7;
+        }
+        .btn-codex:hover {
+            background: linear-gradient(180deg, #d97706 0%, #92400e 100%);
+            border-color: #fde68a;
+            color: #ffffff;
+        }
+
+        #btn-wiki {
+            border-color: rgba(56, 189, 248, 0.35);
+            color: #7dd3fc;
+        }
+        #btn-wiki:hover {
+            border-color: #38bdf8;
+            color: #e0f2fe;
         }
 
         /* Moldura do Ecrã de Jogo */
@@ -335,14 +299,15 @@
             width: 100%;
             aspect-ratio: 16 / 9;
             max-width: 960px;
+            margin: 0 auto;
             display: flex;
             justify-content: center;
             align-items: center;
             background: #020617;
-            border: 2px solid #233148;
+            border: 1px solid rgba(148, 163, 184, 0.24);
             border-radius: 6px;
             overflow: hidden;
-            box-shadow: inset 0 0 35px rgba(0, 0, 0, 0.95);
+            box-shadow: inset 0 0 32px rgba(0, 0, 0, 0.95), 0 8px 24px rgba(0, 0, 0, 0.45);
         }
 
         canvas {
@@ -357,127 +322,161 @@
             touch-action: none;
         }
 
+        /* Ecrã Inteiro Nativo (Canvas exatamente 16:9 para manter coordenadas exatas) */
+        #game-wrapper:fullscreen,
+        #game-wrapper:-webkit-full-screen {
+            width: 100vw;
+            height: 100vh;
+            max-width: none;
+            aspect-ratio: auto;
+            border: none;
+            border-radius: 0;
+            background: #020617;
+        }
+        #game-wrapper:fullscreen canvas,
+        #game-wrapper:-webkit-full-screen canvas {
+            width: min(100vw, calc(100vh * 16 / 9));
+            height: min(100vh, calc(100vw * 9 / 16));
+        }
+
+        #fs-exit-btn {
+            display: none;
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            z-index: 45;
+            background: rgba(8, 12, 24, 0.86);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.65);
+            border-radius: 5px;
+            padding: 6px 10px;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+        }
+        #game-wrapper:fullscreen #fs-exit-btn,
+        #game-wrapper:-webkit-full-screen #fs-exit-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
         #game-wrapper.crt-active::after {
             content: " ";
             display: block;
             position: absolute;
             top: 0; left: 0; bottom: 0; right: 0;
-            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.22) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.025), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.025));
             z-index: 10;
             background-size: 100% 3px, 3px 100%;
             pointer-events: none;
-            opacity: 0.65;
+            opacity: 0.58;
         }
 
-        /* Placa Toponímica Tradicional de Lisboa */
-        #arcade-plaque {
+        /* Dock de Consola SCUMM por baixo do ecrã */
+        #arcade-dock {
             width: 100%;
-            background: linear-gradient(180deg, #1f140e 0%, #100a06 100%);
-            border: 2px solid #b45309;
-            border-radius: 4px;
-            padding: 8px 14px;
-            margin-top: 6px;
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            font-size: 0.68rem;
-            color: #f1f5f9;
-            box-shadow: inset 0 0 15px rgba(180, 83, 9, 0.22);
-            box-sizing: border-box;
-        }
-        .plaque-badge {
-            font-family: 'Press Start 2P', monospace;
-            font-size: 0.50rem;
-            color: #fbbf24;
-            background: rgba(180, 83, 9, 0.35);
-            padding: 3px 8px;
-            border-radius: 3px;
-            border: 1px solid rgba(245, 158, 11, 0.4);
+            justify-content: space-between;
+            gap: 10px;
+            padding: 10px 2px 2px;
+            flex-wrap: wrap;
         }
 
-        /* Barra de Apoio Ko-fi Limpa (Linha Única) */
-        #arcade-kofi-bar {
-            width: 100%;
-            background: linear-gradient(180deg, #1a110a 0%, #0c0805 100%);
-            border: 1px solid #b45309;
-            border-radius: 4px;
-            padding: 6px 14px;
-            margin-top: 6px;
+        .dock-actions {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            font-size: 0.68rem;
-            color: #cbd5e1;
-            box-shadow: inset 0 0 12px rgba(245, 158, 11, 0.12);
-            box-sizing: border-box;
-            white-space: nowrap;
+            gap: 8px;
+            flex-wrap: wrap;
         }
 
-        .kofi-bar-text {
-            color: #cbd5e1;
-            font-size: 0.67rem;
-            font-weight: 500;
-            white-space: nowrap;
+        #arcade-support {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
         }
 
-        .kofi-bar-btn {
-            background: linear-gradient(180deg, #b45309 0%, #78350f 100%);
-            border: 1px solid #fbbf24;
-            color: #ffffff !important;
-            padding: 5px 12px;
-            border-radius: 4px;
-            font-family: 'Press Start 2P', monospace;
-            font-size: 0.44rem;
-            cursor: pointer;
+        .support-btn {
+            background: linear-gradient(180deg, rgba(180, 83, 9, 0.34) 0%, rgba(120, 53, 15, 0.42) 100%);
+            border: 1px solid rgba(245, 158, 11, 0.55);
+            color: #fde68a;
+            padding: 6px 12px;
+            border-radius: 5px;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 600;
             text-decoration: none;
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 6px;
-            transition: all 0.2s ease;
-            box-shadow: 0 2px 0 #291104, 0 0 8px rgba(245, 158, 11, 0.3);
+            min-height: 34px;
+            transition: all 0.16s ease;
             white-space: nowrap;
-            flex-shrink: 0;
-            letter-spacing: 0.5px;
         }
-
-        .kofi-bar-btn:hover {
-            background: linear-gradient(180deg, #d97706 0%, #92400e 100%);
-            border-color: #fef08a;
-            color: #ffffff !important;
+        .support-btn:hover {
+            background: linear-gradient(180deg, #b45309 0%, #78350f 100%);
+            border-color: #fbbf24;
+            color: #ffffff;
             transform: translateY(-1px);
-            box-shadow: 0 3px 12px rgba(245, 158, 11, 0.55), 0 2px 0 #291104;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
         }
 
-        .kofi-bar-btn:active {
-            transform: translateY(1px);
-            box-shadow: 0 0 0;
-        }
-
-        @media (max-width: 640px) {
-            body { padding: 4px; }
-            #arcade-cabinet { border-radius: 0; border: none; padding: 2px; }
-            #arcade-marquee { padding: 4px 6px; }
-            .marquee-title { font-size: 0.85rem; }
-            .marquee-subtitle { font-size: 0.56rem; }
-            #arcade-toolbar { justify-content: center; padding: 2px 4px; }
-            .arcade-actions { gap: 3px; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
-            .arcade-btn { padding: 4px 5px; font-size: 0.38rem; min-height: 22px; min-width: auto !important; }
-            .toolbar-divider { display: none; }
-            #arcade-plaque { flex-direction: column; text-align: center; gap: 4px; font-size: 0.60rem; }
-            #arcade-kofi-bar { padding: 6px 10px; font-size: 0.60rem; }
-            .kofi-bar-text { font-size: 0.60rem; }
-            .kofi-bar-btn { padding: 5px 8px; font-size: 0.40rem; }
-        }
-
-        @media (max-width: 480px) {
-            #arcade-kofi-bar {
+        @media (max-width: 768px) {
+            #arcade-cabinet {
+                padding: 8px;
+                border-radius: 8px;
+            }
+            #arcade-header {
+                flex-wrap: wrap;
+                gap: 6px;
+                padding: 0 2px 8px;
+            }
+            .brand-tag {
+                display: none;
+            }
+            .brand-title {
+                font-size: 0.78rem;
+            }
+            .sys-controls {
+                width: 100%;
+                justify-content: space-between;
+                gap: 4px;
+            }
+            .arcade-btn.btn-sys {
+                flex: 1 1 auto;
+                font-size: 0.64rem;
+                padding: 6px 4px;
+                min-height: 34px;
+            }
+            #arcade-dock {
                 flex-direction: column;
-                text-align: center;
+                align-items: stretch;
+                gap: 8px;
+                padding: 8px 0 2px;
+            }
+            .dock-actions {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 6px;
             }
-            .kofi-bar-btn {
+            .dock-actions .arcade-btn {
+                width: 100%;
+                min-height: 38px;
+                font-size: 0.72rem;
+            }
+            .support-btn {
                 width: 100%;
                 justify-content: center;
+                min-height: 36px;
+            }
+        }
+        @media (max-width: 420px) {
+            .brand-title {
+                font-size: 0.70rem;
             }
         }
 
@@ -911,17 +910,7 @@
         }
 
 
-        /* Modal do Códex: Quem é Quem em Lisboa & Álbum de Instantâneos */
-        .btn-codex {
-            background: linear-gradient(180deg, #d97706, #b45309);
-            border-color: #f59e0b;
-            color: #fff;
-        }
-        .btn-codex:hover {
-            background: linear-gradient(180deg, #f59e0b, #d97706);
-            border-color: #fbbf24;
-            color: #fff;
-        }
+        /* Remove hover glow antigo do botão Codex se existir duplicado */
         .codex-box {
             max-width: 630px;
             width: 96%;
@@ -1339,16 +1328,18 @@
             .codex-char-card { min-width: 140px; }
         }
 
-        /* Ficha Editorial Web (abaixo do ecrã do jogo, sem afetar o viewport inicial) */
+        /* Ficha Editorial Web (harmonizada com Noite Alfacinha) */
         #web-about-section {
-            max-width: 970px;
+            max-width: 980px;
             width: 100%;
-            margin-top: 22px;
-            padding: 18px 20px;
-            background: rgba(10, 16, 30, 0.92);
-            border: 1px solid #334155;
-            border-radius: 6px;
-            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+            margin-top: 18px;
+            padding: 20px 22px;
+            background: rgba(8, 12, 24, 0.86);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(245, 158, 11, 0.30);
+            border-radius: 10px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
             color: #cbd5e1;
             user-select: text;
         }
@@ -1362,10 +1353,24 @@
         }
         #web-about-section h2 {
             font-family: var(--font-pixel, 'Press Start 2P', monospace);
-            font-size: 12px;
+            font-size: 11.5px;
             line-height: 1.6;
             color: #fbbf24;
             margin: 0;
+        }
+        #web-about-section .about-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        #web-about-section .about-chip {
+            font-size: 10.5px;
+            font-weight: 600;
+            color: #93c5fd;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            border-radius: 999px;
+            padding: 2px 9px;
         }
         #web-about-section .about-lead {
             font-size: 12.5px;
@@ -1380,16 +1385,16 @@
             margin-bottom: 14px;
         }
         #web-about-section .about-card {
-            background: rgba(15, 23, 42, 0.85);
-            border: 1px solid #1e293b;
-            border-radius: 4px;
-            padding: 12px;
+            background: rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 6px;
+            padding: 13px;
         }
         #web-about-section .about-card h3 {
             font-family: var(--font-pixel, 'Press Start 2P', monospace);
-            font-size: 9.5px;
+            font-size: 9px;
             line-height: 1.5;
-            color: #38bdf8;
+            color: #7dd3fc;
             margin: 0 0 8px;
         }
         #web-about-section .about-card p,
@@ -1409,26 +1414,37 @@
         #web-about-section .about-links {
             display: flex;
             flex-wrap: wrap;
-            gap: 14px;
-            padding-top: 10px;
-            border-top: 1px solid #1e293b;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(148, 163, 184, 0.16);
             font-size: 11.5px;
         }
+        #web-about-section .about-links-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
         #web-about-section .about-links a {
-            color: #38bdf8;
+            color: #7dd3fc;
             text-decoration: none;
         }
         #web-about-section .about-links a:hover {
             text-decoration: underline;
             color: #fbbf24;
         }
+        #web-about-section .about-credit {
+            color: #64748b;
+            font-size: 11px;
+        }
         @media (max-width: 600px) {
             #web-about-section {
                 padding: 14px 12px;
-                margin-top: 16px;
+                margin-top: 14px;
             }
             #web-about-section h2 {
-                font-size: 10.5px;
+                font-size: 10px;
             }
         }
 
@@ -1456,33 +1472,64 @@
             border-radius: 0;
             box-shadow: none;
             background: #020617;
-            padding: 2px 6px 4px;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            padding: 4px 8px;
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-template-rows: auto minmax(0, 1fr);
             justify-content: center;
+            align-items: center;
+            column-gap: 8px;
+            row-gap: 4px;
         }
-        body.android-app #arcade-marquee,
+        body.android-app #arcade-dock {
+            grid-row: 1;
+            grid-column: 1;
+            width: auto;
+            padding: 0;
+            margin: 0;
+        }
+        body.android-app #arcade-header {
+            grid-row: 1;
+            grid-column: 2;
+            width: auto;
+            padding: 0;
+            margin: 0;
+        }
+        body.android-app .dock-actions,
+        body.android-app .sys-controls {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 4px;
+            width: auto;
+        }
+        body.android-app .arcade-btn {
+            min-height: 28px;
+            padding: 4px 8px;
+            font-size: 0.66rem;
+            width: auto;
+            flex: 0 0 auto;
+        }
+        body.android-app #btn-notif {
+            display: inline-flex;
+        }
+        body.android-app .header-brand,
         body.android-app .arcade-link,
         body.android-app #btn-wiki,
-        body.android-app #arcade-plaque,
-        body.android-app #arcade-kofi-bar,
+        body.android-app #btn-fullscreen,
+        body.android-app #fs-exit-btn,
+        body.android-app #arcade-support,
         body.android-app .kb-hint,
         body.android-app .modal-exit-tip,
         body.android-app #web-about-section {
             display: none !important;
         }
-        body.android-app #btn-notif {
-            display: inline-flex;
-        }
-        body.android-app #arcade-toolbar {
-            padding: 2px 4px 4px;
-            flex-shrink: 0;
-        }
-        body.android-app .arcade-btn {
-            min-height: 28px;
-            padding: 5px 10px;
-            font-size: 0.44rem;
-        }
         body.android-app #game-wrapper {
-            flex: 1 1 auto;
+            grid-row: 2;
+            grid-column: 1 / -1;
+            justify-self: center;
+            align-self: center;
             min-height: 0;
             height: 100%;
             width: auto;
@@ -1496,36 +1543,27 @@
 <body>
 
     <div id="arcade-cabinet">
-        <!-- Marquee Superior Iluminado -->
-        <div id="arcade-marquee">
-            <div class="marquee-decor">✦</div>
-            <div class="marquee-center">
-                <div class="marquee-badge">🇵🇹 AVENTURA GRÁFICA RETRO · LISBOA</div>
-                <h1 class="marquee-title">DESENRASCADO</h1>
-                <div class="marquee-subtitle">« O PURGATÓRIO DE LISBOA » · EDIÇÃO RETRO DE AVENTURA GRÁFICA</div>
+        <!-- Cabeçalho Compacto & Controlos de Sistema -->
+        <header id="arcade-header">
+            <!-- Marca Web (removida no bundle Android) -->
+            <div class="header-brand">
+                <a href="https://birth1mark.com/" target="_blank" rel="noopener noreferrer" class="arcade-link">← birth1mark</a>
+                <span class="header-sep" aria-hidden="true">/</span>
+                <h1 class="brand-title">DESENRASCADO</h1>
+                <span class="brand-tag">LISBOA 16-BIT</span>
             </div>
-            <div class="marquee-decor">✦</div>
-        </div>
-
-        <!-- Barra de Ações & Atalhos Rápidos -->
-        <div id="arcade-toolbar">
-            <a href="https://birth1mark.com/" target="_blank" rel="noopener noreferrer" class="arcade-link">← birth1mark.com</a>
-            <div class="arcade-actions">
-                <button class="arcade-btn btn-curriculum" onclick="openCurriculumModal()" id="btn-curriculum">📜 Currículo</button>
-                <button class="arcade-btn btn-codex" onclick="openCodexModal()" id="btn-codex" style="display: none;">👥 Quem é Quem</button>
-                <button class="arcade-btn btn-achievements" onclick="openAchievementsModal()" id="btn-achievements">🎖️ Conquistas</button>
-                <button class="arcade-btn btn-leaderboard" onclick="openLeaderboard()" id="btn-leaderboard">🏆 Top 10</button>
-                <a href="/wiki" target="_blank" id="btn-wiki" class="arcade-btn" style="text-decoration:none;border-color:#06b6d4;color:#67e8f9;" title="Wiki Oficial, Mapa de Lisboa, Guia &amp; FAQ">📖 Wiki</a>
-                <div class="toolbar-divider"></div>
+            <div class="sys-controls">
                 <button class="arcade-btn btn-sys" onclick="toggleMusic()" id="btn-music" title="Motor de Áudio Interativo LucasArts iMUSE">🎵 iMUSE: ON</button>
                 <button class="arcade-btn btn-sys" onclick="toggleAudio()" id="btn-audio">🔊 SFX: ON</button>
                 <button class="arcade-btn btn-sys" onclick="toggleCRT()" id="btn-crt">📺 CRT: ON</button>
+                <button class="arcade-btn btn-sys" onclick="toggleFullscreen()" id="btn-fullscreen" title="Jogar em Ecrã Inteiro">⛶ Ecrã Inteiro</button>
                 <button class="arcade-btn btn-sys" onclick="toggleNotifications()" id="btn-notif">🔕 Avisos: OFF</button>
             </div>
-        </div>
+        </header>
 
         <div id="game-wrapper" class="crt-active">
             <canvas id="gameCanvas" width="640" height="360"></canvas>
+            <button id="fs-exit-btn" onclick="toggleFullscreen()" title="Sair do Ecrã Inteiro">⤢ Sair</button>
             <div id="toast">Notificação</div>
 
             <!-- Modal: Dossier Curricular do Jogador (LucasArts SCUMM Dossier) -->
@@ -1641,19 +1679,19 @@
             </div>
         </div>
 
-        <!-- Placa Toponímica Tradicional Alfacinha -->
-        <div id="arcade-plaque">
-            <span class="plaque-badge">LARGO DO DESENRASCO</span>
-            <span>« És o Zé Desenrasca, estás em Lisboa sem um tostão. O que vais fazer? » · <b>birth1mark</b></span>
-            <span style="font-size:0.6rem; color:#f59e0b;">🇵🇹 LISBOA 2026</span>
-        </div>
-
-        <!-- Barra de Apoio Ko-fi Limpa (Linha Única) -->
-        <div id="arcade-kofi-bar">
-            <span class="kofi-bar-text">☕ O senhorio aumentou a renda, mas este jogo continua à borla.</span>
-            <a href="https://donate.stripe.com/14AfZh8sC6bagMa0dte3e00" target="_blank" rel="noopener noreferrer" class="kofi-bar-btn" title="Pagar um café ao criador">
-                ☕ Pagar um café ➔
-            </a>
+        <!-- Dock SCUMM de Ações & Apoio -->
+        <div id="arcade-dock">
+            <div class="dock-actions">
+                <button class="arcade-btn btn-curriculum" onclick="openCurriculumModal()" id="btn-curriculum">📜 Currículo</button>
+                <button class="arcade-btn btn-codex" onclick="openCodexModal()" id="btn-codex" style="display: none;">👥 Quem é Quem</button>
+                <button class="arcade-btn btn-achievements" onclick="openAchievementsModal()" id="btn-achievements">🎖️ Conquistas</button>
+                <button class="arcade-btn btn-leaderboard" onclick="openLeaderboard()" id="btn-leaderboard">🏆 Top 10</button>
+                <a href="/wiki" target="_blank" id="btn-wiki" class="arcade-btn" title="Wiki Oficial, Mapa de Lisboa, Guia &amp; FAQ">📖 Wiki</a>
+            </div>
+            <!-- Apoio Web (removido no bundle Android) -->
+            <div id="arcade-support">
+                <a href="https://donate.stripe.com/14AfZh8sC6bagMa0dte3e00" target="_blank" rel="noopener noreferrer" class="support-btn" title="Pagar um café ao criador">☕ Pagar um café</a>
+            </div>
         </div>
     </div>
 
@@ -1661,6 +1699,12 @@
     <section id="web-about-section" aria-labelledby="about-heading">
         <div class="about-head">
             <h2 id="about-heading">O DESENRASCADO: SOBRE O JOGO</h2>
+            <div class="about-chips">
+                <span class="about-chip">100% Grátis</span>
+                <span class="about-chip">Sem Instalação</span>
+                <span class="about-chip">Offline PWA</span>
+                <span class="about-chip">Lisboa 16-Bit</span>
+            </div>
         </div>
         <p class="about-lead">
             <strong>O Desenrascado</strong> é um jogo retro de aventura gráfica e sobrevivência urbana em 16-bit, passado em Lisboa e inspirado nos clássicos SCUMM da LucasArts. Na pele de Zé Desenrasca, tens de resistir à crise da habitação, pagar a renda ao Senhorio e aguentar 30 dias na Campanha antes de desbloqueares o Purgatório Infinito.
@@ -1691,12 +1735,15 @@
             </article>
         </div>
         <nav class="about-links" aria-label="Ligações informativas do Desenrascado">
-            <a href="/wiki">Guia &amp; Enciclopédia (/wiki)</a>
-            <a href="/privacy">Política de Privacidade</a>
-            <a href="https://birth1mark.com/" rel="noopener">birth1mark.com</a>
+            <div class="about-links-nav">
+                <a href="/wiki">Guia &amp; Enciclopédia (/wiki)</a>
+                <a href="/privacy">Política de Privacidade</a>
+                <a href="https://birth1mark.com/" rel="noopener">birth1mark.com</a>
+            </div>
+            <span class="about-credit">Largo do Desenrasco · Lisboa · birth1mark</span>
         </nav>
     </section>
 
-<script src="/game.min.js?v=9.0"></script>
+<script src="/game.min.js?v=9.1"></script>
 </body>
 </html>
