@@ -140,7 +140,7 @@
         /* Moldura Unificada "Noite Alfacinha · Boutique Retro" */
         #arcade-cabinet {
             width: 100%;
-            max-width: 980px;
+            max-width: min(1300px, calc((100vh - 108px) * 16 / 9 + 20px));
             display: flex;
             flex-direction: column;
             align-items: stretch;
@@ -282,12 +282,12 @@
             color: #e0f2fe;
         }
 
-        /* Moldura do Ecrã de Jogo */
+        /* Moldura do Ecrã de Jogo (Escala inteira 2x 1280x720 em desktop) */
         #game-wrapper {
             position: relative;
             width: 100%;
             aspect-ratio: 16 / 9;
-            max-width: 960px;
+            max-width: 1280px;
             margin: 0 auto;
             display: flex;
             justify-content: center;
@@ -414,8 +414,29 @@
             box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
         }
 
+        body.theater-mode {
+            padding: 4px 6px 8px;
+        }
+        body.theater-mode #web-about-section {
+            display: none;
+        }
+        body.theater-mode #arcade-cabinet {
+            max-width: min(98vw, calc((100vh - 76px) * 16 / 9 + 16px));
+            padding: 6px;
+        }
+        body.theater-mode #arcade-header {
+            padding: 0 2px 6px;
+        }
+        body.theater-mode #arcade-dock {
+            padding: 6px 2px 0;
+        }
+        body.theater-mode #game-wrapper {
+            max-width: none;
+        }
+
         @media (max-width: 768px) {
             #arcade-cabinet {
+                max-width: 100%;
                 padding: 8px;
                 border-radius: 8px;
             }
@@ -1506,6 +1527,7 @@
         body.android-app .header-brand,
         body.android-app .arcade-link,
         body.android-app #btn-wiki,
+        body.android-app #btn-theater,
         body.android-app #btn-fullscreen,
         body.android-app #fs-exit-btn,
         body.android-app #arcade-support,
@@ -1545,6 +1567,7 @@
                 <button class="arcade-btn btn-sys" onclick="toggleMusic()" id="btn-music" title="Motor de Áudio Interativo LucasArts iMUSE">🎵 iMUSE: ON</button>
                 <button class="arcade-btn btn-sys" onclick="toggleAudio()" id="btn-audio">🔊 SFX: ON</button>
                 <button class="arcade-btn btn-sys" onclick="toggleCRT()" id="btn-crt">📺 CRT: ON</button>
+                <button class="arcade-btn btn-sys" onclick="toggleTheaterMode()" id="btn-theater" title="Expandir área de jogo na janela (Modo Teatro)">🎞️ Teatro</button>
                 <button class="arcade-btn btn-sys" onclick="toggleFullscreen()" id="btn-fullscreen" title="Jogar em Ecrã Inteiro">⛶ Ecrã Inteiro</button>
                 <button class="arcade-btn btn-sys" onclick="toggleNotifications()" id="btn-notif">🔕 Avisos: OFF</button>
             </div>
@@ -1731,6 +1754,6 @@
         </nav>
     </section>
 
-<script src="/game.min.js?v=9.17"></script>
+<script src="/game.min.js?v=9.18"></script>
 </body>
 </html>
