@@ -1,18 +1,18 @@
 # O Desenrascado: Sobrevivência Urbana em Lisboa (16-Bit RPG)
 
-> Jogo satírico de sobrevivência urbana inspirado na crise da habitação e custo de vida em Lisboa. Construído em 100% Vanilla JavaScript (zero frameworks) com estética pixel art 16-bit LucasArts, disponível para Web e Android.
+> Aventura gráfica 16-bit estilo LucasArts SCUMM inspirada na crise da habitação e custo de vida em Lisboa. Construído em HTML5 Canvas e Vanilla JavaScript (zero frameworks), disponível gratuitamente para Web e Android.
 
 - Jogo Web Oficial: https://desenrascado.pt/
-- Almanaque & Wiki Oficial (Guia de Sobrevivência): https://desenrascado.pt/wiki
+- Almanaque & Wiki Oficial (Guia sem Spoilers): https://desenrascado.pt/wiki
 - Política de Privacidade (Web & Android): https://desenrascado.pt/privacy
 - Sitemap XML: https://desenrascado.pt/sitemap.xml
 - Autor / Portfólio: https://birth1mark.com/ (birth1mark)
 - Repositório GitHub: https://github.com/birth1mark/desenrascado
 
-## Funcionalidades Principais
-- **Campanha de Sobrevivência (4 Semanas em Lisboa):** gere Euros, Fome, Sanidade, Vestuário e ECTS enquanto pagas rendas absurdas, enfrentas a Carris, Finanças, senhorios e turistas.
-- **Modo Purgatório Infinito (Endless Mode):** continua após a 4ª semana com inflação de +10%/semana na renda.
-- **Sistema de Auto-Save & Retoma:** guarda o progresso automaticamente em `localStorage` (funciona 100% offline).
-- **Leaderboard Global:** tabela de classificações em tempo real dos maiores desenrascados.
-- **Partilha 9:16 Story PNG com QR Code:** gera automaticamente um cartão retro 16-bit com estatísticas e QR code para partilhar.
-- **Zero Anúncios & Privacidade Total:** 100% gratuito, sem trackers invasivos e sem recolha de dados pessoais.
+## Funcionalidades Principais (Edição LucasArts 2.0)
+- **Layout Panorâmico SCUMM & Personagens Animadas:** interiores em 16-bit desimpedidos no topo com 9 NPCs animados (`interior_npcs.png`) e presença do parceiro em casa, acompanhados pela consola SCUMM de retrato, diálogos em árvore e ações paginadas.
+- **Prólogo & Narrativa Viva:** arranque interativo no Dia 1, **Noite de Santo António (Dia 13)** com decoração de rua e arraial, **6 mini-arcos de história de 3 episódios** com regalias permanentes, saudação social reativa e apoio de vizinhança em momentos críticos.
+- **Sobrevivência & Economia de Bairro:** gere Euros, Fome, Sanidade, Vestuário, ECTS (IST), 6 carreiras com promoções por experiência acumulada e o **Caderno de Fiado** (crédito de confiança na Tasca Ti Zé e Mercearia da Cátia).
+- **Ritmo Semanal Lisboeta & Vida em Casa:** ciclos Seg–Dom com Feira da Ladra (terças e sábados), Sextas de Fado, Domingos românticos, dilemas matinais interativos no jornal, lembranças alfacinhas, bilhetes do parceiro e **5 colecionáveis decorativos visíveis no teu quarto** com bónus matinais.
+- **Áudio *iMUSE* Quente & Ambiente:** banda sonora adaptativa por zona via Web Audio API estilo SoundBlaster 1993, chuva dinâmica, gaivotas no Miradouro e sino do Elétrico 28.
+- **Modo Purgatório Infinito, Hall of Fame & Certidão 9:16:** auto-save offline em `localStorage`, leaderboard global e cartão PNG com QR code para partilha, 100% gratuito e sem anúncios.
