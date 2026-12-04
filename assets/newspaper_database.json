@@ -12,8 +12,8 @@
         "sleptAcampada": true
       },
       "effect": {
-        "sanity": 25,
-        "hunger": 20,
+        "sanity": 12,
+        "hunger": 10,
         "wallet": 0
       },
       "stamp": "TENDA EM RESISTÊNCIA",
@@ -29,8 +29,8 @@
         "sleptAcampada": true
       },
       "effect": {
-        "sanity": 20,
-        "hunger": 15,
+        "sanity": 10,
+        "hunger": 8,
         "wallet": 0
       },
       "stamp": "PAZ À BEIRA-RIO",

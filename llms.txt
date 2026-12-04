@@ -10,7 +10,7 @@
 - Repositório GitHub: https://github.com/birth1mark/desenrascado
 
 ## Funcionalidades Principais
-- **Campanha de Sobrevivência (4 Semanas em Lisboa):** gere Euros, Energia, Sanidade e Prestígio/Cunha enquanto pagas rendas absurdas, enfrentas a Carris, Finanças, senhorios e turistas.
+- **Campanha de Sobrevivência (4 Semanas em Lisboa):** gere Euros, Fome, Sanidade, Vestuário e ECTS enquanto pagas rendas absurdas, enfrentas a Carris, Finanças, senhorios e turistas.
 - **Modo Purgatório Infinito (Endless Mode):** continua após a 4ª semana com inflação de +10%/semana na renda.
 - **Sistema de Auto-Save & Retoma:** guarda o progresso automaticamente em `localStorage` (funciona 100% offline).
 - **Leaderboard Global:** tabela de classificações em tempo real dos maiores desenrascados.
